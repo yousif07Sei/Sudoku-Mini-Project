@@ -1,0 +1,410 @@
+{
+  "board" : [ [ {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 4,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 2,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 8,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 1,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 5,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 6,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 7,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 3,
+    "isFixed" : false
+  } ], [ {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 1,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 6,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 3,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 7,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 4,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 8,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 2,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 5,
+    "isFixed" : false
+  } ], [ {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 3,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 7,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 5,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 8,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 6,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 2,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 4,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 1,
+    "isFixed" : false
+  } ], [ {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 9,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 8,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 1,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 4,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 2,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 3,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 5,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 6,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 7,
+    "isFixed" : true
+  } ], [ {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 5,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 6,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 4,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 7,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 1,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 8,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 3,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 2,
+    "isFixed" : false
+  } ], [ {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 7,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 3,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 2,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 5,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 6,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 1,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 8,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 4,
+    "isFixed" : true
+  } ], [ {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 2,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 4,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 3,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 6,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 8,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 1,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 7,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 5,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 9,
+    "isFixed" : true
+  } ], [ {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 6,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 1,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 7,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 4,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 5,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 2,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 3,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 8,
+    "isFixed" : true
+  } ], [ {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 8,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 5,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 9,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 2,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 3,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : true,
+    "value" : 7,
+    "isFixed" : true
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 4,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 1,
+    "isFixed" : false
+  }, {
+    "empty" : false,
+    "fixed" : false,
+    "value" : 6,
+    "isFixed" : false
+  } ] ],
+  "puzzleName" : "Puzzle 1",
+  "filePath" : "puzzles/puzzle1.json"
+}

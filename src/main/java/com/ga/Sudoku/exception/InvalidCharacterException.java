@@ -1,4 +1,7 @@
 package com.ga.Sudoku.exception;
 
-public class InvalidCharacterException {
+public class InvalidCharacterException extends RuntimeException {
+    public InvalidCharacterException(String message) {
+        super(message);
+    }
 }
